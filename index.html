@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1626">
+  <meta name="description" content="Dra. Suziellen Mendonça — odontologia, ortodontia, alinhadores invisíveis, clareamento e estética dental em Altamira, Pará.">
+  <title>Dra. Suziellen Mendonça | Odontologia em Altamira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0b1626;--navy2:#111f33;--navy3:#172941;--gold:#e8b96a;--white:#f6f4ef;--muted:#aab6c6;--line:rgba(232,185,106,.28);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--navy);color:var(--white);font-family:var(--sans);line-height:1.65} a{color:inherit;text-decoration:none} img{display:block;width:100%;height:100%;object-fit:cover}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}.eyebrow{color:var(--gold);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}.serif{font-family:var(--serif);font-weight:500;line-height:1.12;letter-spacing:-.025em}
+    header{height:86px;display:flex;align-items:center;border-bottom:1px solid rgba(255,255,255,.07);position:absolute;z-index:10;top:0;left:0;width:100%}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:var(--serif);font-size:1.16rem;line-height:1.1}.brand small{display:block;color:var(--gold);font:600 .58rem var(--sans);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}.links{display:flex;gap:30px;color:#d3dbe5;font-size:.84rem}.links a:hover{color:var(--gold)}.menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--white);padding:8px 12px;border-radius:4px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border:1px solid var(--gold);border-radius:3px;font-size:.78rem;letter-spacing:.04em;font-weight:700;transition:.25s ease}.btn.gold{background:var(--gold);color:#182335}.btn.outline{color:var(--white);background:transparent}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px #0004}.btn.small{padding:9px 14px;font-size:.7rem}
+    .hero{min-height:760px;display:grid;align-items:center;padding:145px 0 80px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,#203752 0%,#101e31 37%,#0b1626 73%)}.hero-grid{display:grid;grid-template-columns:1fr .92fr;align-items:center;gap:48px}.hero-copy{position:relative;z-index:2}.hero h1{font-size:clamp(3.2rem,6vw,5.8rem);max-width:670px;margin:18px 0 24px}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{max-width:470px;color:var(--muted);font-size:1rem;margin:0 0 32px}.actions{display:flex;gap:13px;flex-wrap:wrap}.hero-photo{height:540px;position:relative;border-radius:2px;overflow:hidden;box-shadow:0 25px 70px #0006}.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,transparent 34%,transparent 70%,var(--navy) 100%),linear-gradient(0deg,var(--navy) 0%,transparent 28%)}.hero-photo img{object-position:center}
+    .photo-note{position:absolute;bottom:22px;right:24px;z-index:2;color:#d9e0e8;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+    section{padding:105px 0}.section-alt{background:var(--navy2)}.intro{max-width:650px;margin-bottom:48px}.intro h2,.split h2,.contact h2{font-size:clamp(2.3rem,4vw,3.6rem);margin:13px 0 18px}.intro p,.split p{color:var(--muted);margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}.split-photo{height:480px;position:relative}.split-photo:after{content:"";position:absolute;inset:0;border:1px solid var(--line);transform:translate(13px,13px);pointer-events:none}.split-copy{padding:20px 0 20px 10px}.split-copy .btn{margin-top:28px}.gold-line{width:58px;height:1px;background:var(--gold);margin:25px 0}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:var(--navy3);border:1px solid rgba(255,255,255,.06);transition:.25s;overflow:hidden}.service:hover{transform:translateY(-5px);border-color:var(--line)}.service-img{height:205px;overflow:hidden}.service-img img{transition:transform .5s}.service:hover img{transform:scale(1.04)}.service-body{padding:25px}.service h3{font:500 1.45rem var(--serif);margin:0 0 10px}.service p{color:var(--muted);font-size:.88rem;min-height:58px;margin:0 0 20px}.service a{color:var(--gold);font-size:.75rem;font-weight:700;letter-spacing:.06em}
+    .quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.quote{padding:27px;background:#14243a;border:1px solid rgba(255,255,255,.07)}.stars{color:var(--gold);letter-spacing:.18em}.quote p{color:#d4dce5;font-family:var(--serif);font-size:1.13rem}.quote small{color:var(--muted)}
+    .faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.faq-list details{border-bottom:1px solid rgba(255,255,255,.12);padding:20px 0}.faq-list summary{cursor:pointer;list-style:none;font-weight:600;display:flex;justify-content:space-between;gap:20px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";color:var(--gold);font-size:1.3rem}.faq-list details[open] summary:after{content:"−"}.faq-list details p{color:var(--muted);font-size:.9rem;margin:12px 28px 0 0}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px}.contact-info{display:grid;gap:24px;margin:30px 0}.info-item b{display:block;color:var(--gold);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:5px}.info-item span{color:#dce3eb}.map{min-height:390px;border:1px solid var(--line);filter:saturate(.75) contrast(1.05)}.map iframe{width:100%;height:100%;min-height:390px;border:0;filter:grayscale(.75) invert(.9) hue-rotate(175deg) contrast(.85)}
+    footer{padding:30px 0;border-top:1px solid rgba(255,255,255,.1);background:#091321}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:.78rem}.social{display:flex;gap:20px}.social a{color:var(--gold)}.float-wa{position:fixed;right:22px;bottom:22px;z-index:20;background:var(--gold);color:#172335;padding:13px 18px;border-radius:30px;font-size:.78rem;font-weight:700;box-shadow:0 8px 28px #0006}
+    @media(max-width:850px){.links{display:none;position:absolute;top:85px;left:0;right:0;background:#0b1626;padding:22px 24px;flex-direction:column;gap:17px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu-toggle{display:block}.nav>.btn{display:none}.hero{min-height:auto;padding:130px 0 65px}.hero-grid{grid-template-columns:1fr;gap:34px}.hero-photo{height:420px;order:-1}.hero h1{font-size:clamp(3rem,12vw,4.6rem)}.split,.faq-wrap,.contact-grid{grid-template-columns:1fr;gap:38px}.split-photo{height:380px}.split-copy{padding:0}.services-grid{grid-template-columns:repeat(2,1fr)}.quote-grid{grid-template-columns:1fr}.faq-wrap{gap:15px}.map{min-height:330px}}
+    @media(max-width:540px){.wrap{width:min(100% - 34px,1160px)}header{height:72px}.brand{font-size:1rem}.links{top:71px}.hero{padding-top:105px}.hero-photo{height:330px}.hero h1{font-size:3.15rem}.hero p{font-size:.92rem}.actions{flex-direction:column;align-items:stretch}.btn{width:100%}section{padding:76px 0}.services-grid{grid-template-columns:1fr}.service-img{height:220px}.split-photo{height:300px}.footer-row{flex-direction:column;align-items:flex-start}.float-wa{right:14px;bottom:14px}.intro h2,.split h2,.contact h2{font-size:2.5rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">Dra. Suziellen Mendonça<small>Odontologia & Estética</small></a>
+    <nav class="links" id="menu"><a href="#sobre">A clínica</a><a href="#servicos">Tratamentos</a><a href="#avaliacoes">Depoimentos</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a></nav>
+    <a class="btn outline" href="https://wa.me/5593991277302?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta.">Agendar consulta</a>
+    <button class="menu-toggle" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu ☰</button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Odontologia em Altamira · Pará</span>
+        <h1 class="serif">Seu sorriso merece um cuidado <em>especial.</em></h1>
+        <p>Odontologia com atenção aos detalhes, tecnologia e um olhar cuidadoso para a sua saúde e confiança.</p>
+        <div class="actions">
+          <a class="btn gold" href="https://wa.me/5593991277302?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Agendar avaliação <span>↗</span></a>
+          <a class="btn outline" href="#servicos">Conhecer tratamentos</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=85" alt="Ambiente de atendimento odontológico">
+        <span class="photo-note">Cuidado em cada detalhe</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap split">
+      <div class="split-photo"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1100&q=85" alt="Profissional realizando atendimento odontológico"></div>
+      <div class="split-copy">
+        <span class="eyebrow">Cuidado que transforma</span>
+        <h2 class="serif">Mais confiança para sorrir todos os dias.</h2>
+        <div class="gold-line"></div>
+        <p>Na Dra. Suziellen Mendonça, cada plano de tratamento começa com uma conversa e uma avaliação individual. Nosso propósito é oferecer uma experiência acolhedora e um cuidado odontológico atento às necessidades de cada paciente.</p>
+        <a class="btn gold" href="https://wa.me/5593991277302?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20a%20cl%C3%ADnica.">Fale com a equipe ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="servicos">
+    <div class="wrap">
+      <div class="intro">
+        <span class="eyebrow">Nossos tratamentos</span>
+        <h2 class="serif">Odontologia completa para o seu sorriso.</h2>
+        <p>Conheça alguns dos cuidados e tratamentos disponíveis. A indicação ideal é definida após avaliação profissional.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service"><div class="service-img"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=80" alt="Clareamento dental"></div><div class="service-body"><h3>Clareamento dental</h3><p>Cuidados estéticos para realçar a luminosidade natural do sorriso.</p><a href="https://wa.me/5593991277302?text=Tenho%20interesse%20em%20clareamento%20dental.">SAIBA MAIS ↗</a></div></article>
+        <article class="service"><div class="service-img"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=80" alt="Ortodontia"></div><div class="service-body"><h3>Ortodontia</h3><p>Aparelhos ortodônticos para cuidar do alinhamento e da função do sorriso.</p><a href="https://wa.me/5593991277302?text=Tenho%20interesse%20em%20aparelho%20ortod%C3%B4ntico.">SAIBA MAIS ↗</a></div></article>
+        <article class="service"><div class="service-img"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=900&q=80" alt="Alinhadores transparentes"></div><div class="service-body"><h3>Alinhadores invisíveis</h3><p>Uma alternativa discreta para o tratamento ortodôntico, conforme indicação.</p><a href="https://wa.me/5593991277302?text=Quero%20saber%20sobre%20alinhadores%20invis%C3%ADveis.">SAIBA MAIS ↗</a></div></article>
+        <article class="service"><div class="service-img"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=900&q=80" alt="Facetas em resina"></div><div class="service-body"><h3>Facetas em resina</h3><p>Possibilidades estéticas planejadas para valorizar a harmonia do sorriso.</p><a href="https://wa.me/5593991277302?text=Tenho%20interesse%20em%20facetas%20em%20resina.">SAIBA MAIS ↗</a></div></article>
+        <article class="service"><div class="service-img"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=900&q=80" alt="Limpeza dental"></div><div class="service-body"><h3>Limpeza dental</h3><p>Prevenção e manutenção da saúde bucal com acompanhamento profissional.</p><a href="https://wa.me/5593991277302?text=Quero%20agendar%20uma%20limpeza%20dental.">SAIBA MAIS ↗</a></div></article>
+        <article class="service"><div class="service-img"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=80" alt="Tratamentos odontológicos"></div><div class="service-body"><h3>Tratamentos clínicos</h3><p>Tratamento de canal, restaurações e aparelhos kids com atenção individual.</p><a href="https://wa.me/5593991277302?text=Quero%20informa%C3%A7%C3%B5es%20sobre%20tratamentos%20cl%C3%ADnicos.">SAIBA MAIS ↗</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="avaliacoes">
+    <div class="wrap">
+      <div class="intro"><span class="eyebrow">A experiência dos pacientes</span><h2 class="serif">Confiança construída com cuidado.</h2><p>A clínica possui avaliação 5,0/5 com 52 avaliações informadas no perfil compartilhado.</p></div>
+      <div class="quote-grid">
+        <div class="quote"><div class="stars">★★★★★</div><p>“Atendimento atencioso e cuidado em cada etapa.”</p><small>Depoimento ilustrativo — substitua por uma avaliação autorizada.</small></div>
+        <div class="quote"><div class="stars">★★★★★</div><p>“Uma experiência acolhedora desde a primeira consulta.”</p><small>Depoimento ilustrativo — substitua por uma avaliação autorizada.</small></div>
+        <div class="quote"><div class="stars">★★★★★</div><p>“Explicações claras e atenção às minhas necessidades.”</p><small>Depoimento ilustrativo — substitua por uma avaliação autorizada.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="faq">
+    <div class="wrap faq-wrap">
+      <div><span class="eyebrow">Perguntas frequentes</span><h2 class="serif" style="font-size:clamp(2.4rem,4vw,3.5rem);margin:14px 0">Ficou com alguma dúvida?</h2><p style="color:var(--muted)">Estamos à disposição para orientar você e ajudar no agendamento.</p><a class="btn gold" href="https://wa.me/5593991277302?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida.">Perguntar pelo WhatsApp ↗</a></div>
+      <div class="faq-list">
+        <details><summary>Como faço para agendar uma consulta?</summary><p>Entre em contato pelo WhatsApp. A equipe poderá informar os horários disponíveis e orientar sobre o agendamento.</p></details>
+        <details><summary>Quais tratamentos são oferecidos?</summary><p>Clareamento dental, aparelho ortodôntico, alinhadores invisíveis, facetas em resina, limpeza dental, tratamento de canal, restaurações e aparelhos kids.</p></details>
+        <details><summary>Como saber qual tratamento é indicado para mim?</summary><p>A indicação depende de uma avaliação individual, considerando sua saúde bucal, suas necessidades e seus objetivos.</p></details>
+        <details><summary>Onde fica a clínica?</summary><p>Tv. Deóclides de Almeida, bairro Brasília, Altamira — PA, CEP 68375-070.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap contact-grid">
+      <div class="contact">
+        <span class="eyebrow">Visite ou fale conosco</span><h2 class="serif">Seu próximo sorriso começa aqui.</h2>
+        <div class="contact-info">
+          <div class="info-item"><b>Endereço</b><span>Tv. Deóclides de Almeida — Brasília<br>Altamira — PA · CEP 68375-070</span></div>
+          <div class="info-item"><b>WhatsApp</b><span>(93) 99127-7302</span></div>
+          <div class="info-item"><b>Horário de funcionamento</b><span>Segunda a sexta-feira. Para confirmar os horários de atendimento, fale com a equipe pelo WhatsApp.</span></div>
+        </div>
+        <a class="btn gold" href="https://wa.me/5593991277302?text=Ol%C3%A1%2C%20gostaria%20de%20consultar%20os%20hor%C3%A1rios%20de%20atendimento.">Consultar horários ↗</a>
+      </div>
+      <div class="map"><iframe title="Mapa da clínica Dra. Suziellen Mendonça" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tv.%20De%C3%B3clides%20de%20Almeida%2C%20Bras%C3%ADlia%2C%20Altamira%20-%20PA%2C%2068375-070&output=embed"></iframe></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Dra. Suziellen Mendonça. Todos os direitos reservados.</span><div class="social"><a href="https://wa.me/5593991277302">WhatsApp</a><a href="https://www.instagram.com/suziellemendoca/" target="_blank" rel="noopener noreferrer">Instagram</a></div><span>Odontologia em Altamira — PA</span></div></footer>
+<a class="float-wa" href="https://wa.me/5593991277302?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." aria-label="Fale pelo WhatsApp">WhatsApp ↗</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));</script>
+</body>
+</html>
